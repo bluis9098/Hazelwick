@@ -1,4 +1,4 @@
-list=[23,87,21,45,90,20]
+list=[23,87,21,45,90]
 
 for i in range(len(list)):                                #Number of passes
     for j in range(len(list)-1):                               #Iterate through the list
